@@ -9,8 +9,8 @@
 ## How To Config Locally?
      Define new environment variables:
         1. Open 'cmd' program
-        2. Execute the command: <strong>'py full_path/OpenPose_demo_1.0.1/Global_Var_Installer.py' or 'python full_path/OpenPose_demo_1.0.1/Global_Var_Installer.py'
-        3. Write <strong>'set'</strong> and than enter to verify that the environment variables were defined well
+        2. Execute the command: 'py full_path/OpenPose_demo_1.0.1/Global_Var_Installer.py' or 'python full_path/OpenPose_demo_1.0.1/Global_Var_Installer.py'
+        3. Write 'set' and than enter to verify that the environment variables were defined well
         If the environment variables did not define well, do the next steps:
             1. Open 'cmd' program
             2. Copy the full path of 'OpenPose_demo_1.0.1' directory
