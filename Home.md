@@ -10,11 +10,11 @@
      Define new environment variables:
         1. Open 'cmd' program
         2. Copy the full path of 'OpenPose_demo_1.0.1' directory
-        3. Write the command: 'set CUSTOM_OPEN_POSE=' and append this the full path you copied
+        3. Write the command: 'SETX CUSTOM_OPEN_POSE=' and append this the full path you copied
         4. Copy the full path of 'OpenPose_demo_1.0.1/images_buffer' directory
-        5. Write the command: 'set IMAGES_BUFFER=' and append this the full path you copied
+        5. Write the command: 'SETX IMAGES_BUFFER=' and append this the full path you copied
         6. Copy the full path of 'OpenPose_demo_1.0.1/output_values' directory
-        7. Write the command: 'set OUTPUT_VALUES=' and append this the full path you copied	
+        7. Write the command: 'SETX OUTPUT_VALUES=' and append this the full path you copied	
         8. Press enter
         9. Write 'set' and than enter to verify that the environment variables were defined well				
 ## How To Take The Calibration Images?
