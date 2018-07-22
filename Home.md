@@ -30,7 +30,7 @@
         At end of each image taking you will see a preview of that image to decide if it is good enough, if it doesn't take immidiately another one
         Do this process to all the participates [sum of 4*4 images at the end]
         Press '5' to finish the process
-    - IMPORTANT: Take all calibrated images into 'buffer_images' directory**
+    - IMPORTANT: Take all calibrated images into 'buffer_images' directory
 ## How To Compute Calibration Key-points?
     - You can do this step using another directory than 'buffer_images' and the output will be stored still in 'output_values'
     1. Open 'cmd' program
