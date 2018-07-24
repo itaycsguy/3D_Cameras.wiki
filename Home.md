@@ -27,7 +27,7 @@
         * Determine a number to each person as prework
     4. Press 'i' - to take the calibration images	 
     5. Say to person x to look at person y and press 'y' key to take that image
-        * Repeat this method y equals to each group member
+        * Repeat this method where y equals to each group member
     6. Say person x to look straight and press '5' key to take that image
         * At the end of each image taking, you will see a preview of that image to decide if it is good enough, if it doesn't take immidiately another one - the last one will stay!
     7. Press 'Esc' to finish the process of current person x
