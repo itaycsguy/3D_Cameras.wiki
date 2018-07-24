@@ -24,12 +24,14 @@
     1. Connect 4 cameras with usb to your computer [logitech c920 is recommanded]
     2. Open 'cmd' program
     3. Execute the command: 'py full_path/CamCircEnv.py' or 'python full_path/CamCircEnv.py'
-    4. Press 'i' - to take the calibration images
-        The process run over person 1 until person 4 so it can be smarter to determine a number to each person as pre-work	 
-        For some person i you need to say to look at person j and press j key to take that image
-        At end of each image taking you will see a preview of that image to decide if it is good enough, if it doesn't take immidiately another one
-        Do this process to all the participates [sum of 4*4 images at the end]
-        Press '5' to finish the process
+        * Determine a number to each person as prework
+    4. Press 'i' - to take the calibration images	 
+    5. Say to person x to look at person y and press 'y' key to take that image
+        * Repeat this method y equals to each group member
+    6. Say person x to look straight and press '5' key to take that image
+        * At the end of each image taking, you will see a preview of that image to decide if it is good enough, if it doesn't take immidiately another one - the last one will stay!
+    7. Press 'Esc' to finish the process of current person x
+    8. Repeat This process for each participate in the group [total images amount is 4*4 at the end] 
     - IMPORTANT: Take all calibrated images into 'buffer_images' directory
 ## How To Compute Calibration Key-points?
     - You can do this step using another directory than 'buffer_images' and the output will be stored still in 'output_values'
