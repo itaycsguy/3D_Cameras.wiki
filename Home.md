@@ -6,7 +6,7 @@
 
 *BE AWARE - use a compatible python version that appear in the repository*
 
-**BE CAREFUL - Download one more directory names 'models' and put it into 'OpenPose_demo_1.0.1' directory:**
+**BE CAREFUL - Download one more directory named 'models' and put it into 'OpenPose_demo_1.0.1' directory:**
 
 [Download 'models'](https://drive.google.com/file/d/17Ok4SfOXYMbD2lg86jIuHeoUVlLfnvQp/view?usp=sharing)
 
