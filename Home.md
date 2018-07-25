@@ -8,7 +8,7 @@
 
 **BE CAREFUL - Download one more directory names 'models' and put it into 'OpenPose_demo_1.0.1' directory:**
 
-[Future 'models' Link](https://github.com/itaycsguy/3D_Cameras)
+[Download 'models'](https://drive.google.com/file/d/17Ok4SfOXYMbD2lg86jIuHeoUVlLfnvQp/view?usp=sharing)
 
 ## How To Config Locally?
      Define new environment variables:
